@@ -7,7 +7,7 @@ The tool is designed for two workflows:
 - Human navigation of unfamiliar codebases.
 - AI agent context gathering with bounded, queryable output.
 
-License: MIT
+License: GPL v3
 
 Author email: jianxincai@hotmail.com
 
