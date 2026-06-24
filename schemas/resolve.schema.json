@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "code-analyzer resolve output",
+  "type": "object",
+  "required": ["schema_version", "summary", "resolved_edges", "ambiguous_edges", "unresolved_edges", "truncated"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "summary": {
+      "type": "object",
+      "required": ["total_calls", "resolved", "ambiguous", "unresolved"],
+      "properties": {
+        "total_calls": { "type": "integer", "minimum": 0 },
+        "resolved": { "type": "integer", "minimum": 0 },
+        "ambiguous": { "type": "integer", "minimum": 0 },
+        "unresolved": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "resolved_edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "original_to", "resolved_to", "resolution", "confidence"],
+        "properties": {
+          "from": { "type": "string" },
+          "original_to": { "type": "string" },
+          "resolved_to": { "type": "string" },
+          "resolution": { "type": "string" },
+          "confidence": { "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "ambiguous_edges": { "type": "array" },
+    "unresolved_edges": { "type": "array" },
+    "truncated": { "type": "object" }
+  }
+}

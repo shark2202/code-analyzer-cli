@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "code-analyzer review output",
+  "type": "object",
+  "required": ["schema_version", "changed_files", "impact_summary", "affected_files", "resolver_summary", "risk", "notes"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "changed_files": { "type": "array", "items": { "type": "string" } },
+    "changed_roots": { "type": "array" },
+    "impact_summary": { "type": "object" },
+    "affected_files": { "type": "array", "items": { "type": "string" } },
+    "suggested_tests": { "type": "array" },
+    "resolver_summary": {
+      "type": "object",
+      "required": ["total_calls", "resolved", "ambiguous", "unresolved"],
+      "properties": {
+        "total_calls": { "type": "integer", "minimum": 0 },
+        "resolved": { "type": "integer", "minimum": 0 },
+        "ambiguous": { "type": "integer", "minimum": 0 },
+        "unresolved": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "risk": {
+      "type": "object",
+      "required": ["level", "score", "reasons"],
+      "properties": {
+        "level": { "enum": ["low", "medium", "high"] },
+        "score": { "type": "integer", "minimum": 0 },
+        "reasons": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "notes": { "type": "array", "items": { "type": "string" } },
+    "truncated": { "type": "object" }
+  }
+}

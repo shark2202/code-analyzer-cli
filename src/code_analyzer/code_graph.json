@@ -1,0 +1,1128 @@
+{
+  "meta": {
+    "path": "./src/code_analyzer",
+    "timestamp": "1775925745",
+    "languages": [
+      "rust"
+    ],
+    "incremental": true
+  },
+  "structure": {
+    "files": [
+      {
+        "path": "cache.rs",
+        "size": 3566,
+        "lines": 126,
+        "language": "rust"
+      },
+      {
+        "path": "detect.rs",
+        "size": 5215,
+        "lines": 201,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\c.rs",
+        "size": 5076,
+        "lines": 153,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\go.rs",
+        "size": 6025,
+        "lines": 186,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\java.rs",
+        "size": 5092,
+        "lines": 153,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\javascript.rs",
+        "size": 6179,
+        "lines": 179,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\mod.rs",
+        "size": 2447,
+        "lines": 77,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\python.rs",
+        "size": 7335,
+        "lines": 226,
+        "language": "rust"
+      },
+      {
+        "path": "extract\\rust.rs",
+        "size": 5612,
+        "lines": 176,
+        "language": "rust"
+      },
+      {
+        "path": "graph\\build.rs",
+        "size": 3754,
+        "lines": 145,
+        "language": "rust"
+      },
+      {
+        "path": "graph\\cluster.rs",
+        "size": 3083,
+        "lines": 99,
+        "language": "rust"
+      },
+      {
+        "path": "graph\\mod.rs",
+        "size": 98,
+        "lines": 6,
+        "language": "rust"
+      },
+      {
+        "path": "mod.rs",
+        "size": 4098,
+        "lines": 160,
+        "language": "rust"
+      },
+      {
+        "path": "output.rs",
+        "size": 4428,
+        "lines": 141,
+        "language": "rust"
+      }
+    ],
+    "directories": [
+      "extract",
+      "graph"
+    ]
+  },
+  "definitions": {
+    "functions": [
+      {
+        "name": "get_extractor",
+        "file": "extract\\mod.rs",
+        "line": 25,
+        "col": 0,
+        "params": [
+          "language"
+        ]
+      },
+      {
+        "name": "extract_all",
+        "file": "extract\\mod.rs",
+        "line": 37,
+        "col": 0,
+        "params": [
+          "files"
+        ]
+      },
+      {
+        "name": "detect_file_types",
+        "file": "detect.rs",
+        "line": 14,
+        "col": 0
+      },
+      {
+        "name": "is_supported_language",
+        "file": "detect.rs",
+        "line": 79,
+        "col": 0,
+        "params": [
+          "ext",
+          "languages"
+        ]
+      },
+      {
+        "name": "detect_files",
+        "file": "detect.rs",
+        "line": 93,
+        "col": 0,
+        "params": [
+          "root",
+          "languages",
+          "ignore_patterns",
+          ""
+        ]
+      },
+      {
+        "name": "detect_files_parallel",
+        "file": "detect.rs",
+        "line": 145,
+        "col": 0,
+        "params": [
+          "root",
+          "languages",
+          "ignore_patterns",
+          ""
+        ]
+      },
+      {
+        "name": "count_stats",
+        "file": "detect.rs",
+        "line": 190,
+        "col": 0,
+        "params": [
+          "files"
+        ]
+      }
+    ],
+    "classes": [
+      {
+        "name": "Analyzer",
+        "file": "output.rs",
+        "line": 9,
+        "col": 0
+      },
+      {
+        "name": "impl@15",
+        "file": "output.rs",
+        "line": 15,
+        "col": 0
+      },
+      {
+        "name": "CommunityDetector",
+        "file": "graph\\cluster.rs",
+        "line": 4,
+        "col": 0
+      },
+      {
+        "name": "impl@6",
+        "file": "graph\\cluster.rs",
+        "line": 6,
+        "col": 0
+      },
+      {
+        "name": "GoExtractor",
+        "file": "extract\\go.rs",
+        "line": 4,
+        "col": 0
+      },
+      {
+        "name": "GraphNode",
+        "file": "graph\\build.rs",
+        "line": 6,
+        "col": 0
+      },
+      {
+        "name": "GraphEdge",
+        "file": "graph\\build.rs",
+        "line": 15,
+        "col": 0
+      },
+      {
+        "name": "GraphBuilder",
+        "file": "graph\\build.rs",
+        "line": 22,
+        "col": 0
+      },
+      {
+        "name": "impl@27",
+        "file": "graph\\build.rs",
+        "line": 27,
+        "col": 0
+      },
+      {
+        "name": "CacheEntry",
+        "file": "cache.rs",
+        "line": 8,
+        "col": 0
+      },
+      {
+        "name": "Manifest",
+        "file": "cache.rs",
+        "line": 15,
+        "col": 0
+      },
+      {
+        "name": "Cache",
+        "file": "cache.rs",
+        "line": 19,
+        "col": 0
+      },
+      {
+        "name": "impl@24",
+        "file": "cache.rs",
+        "line": 24,
+        "col": 0
+      },
+      {
+        "name": "JavaExtractor",
+        "file": "extract\\java.rs",
+        "line": 4,
+        "col": 0
+      },
+      {
+        "name": "ExtractionResult",
+        "file": "extract\\mod.rs",
+        "line": 70,
+        "col": 0
+      },
+      {
+        "name": "PythonExtractor",
+        "file": "extract\\python.rs",
+        "line": 5,
+        "col": 0
+      },
+      {
+        "name": "impl@173",
+        "file": "extract\\python.rs",
+        "line": 173,
+        "col": 0
+      },
+      {
+        "name": "RustExtractor",
+        "file": "extract\\rust.rs",
+        "line": 4,
+        "col": 0
+      },
+      {
+        "name": "AnalysisOptions",
+        "file": "mod.rs",
+        "line": 14,
+        "col": 0
+      },
+      {
+        "name": "AnalysisOutput",
+        "file": "mod.rs",
+        "line": 51,
+        "col": 0
+      },
+      {
+        "name": "Meta",
+        "file": "mod.rs",
+        "line": 68,
+        "col": 0
+      },
+      {
+        "name": "Structure",
+        "file": "mod.rs",
+        "line": 76,
+        "col": 0
+      },
+      {
+        "name": "FileInfo",
+        "file": "mod.rs",
+        "line": 82,
+        "col": 0
+      },
+      {
+        "name": "Definitions",
+        "file": "mod.rs",
+        "line": 90,
+        "col": 0
+      },
+      {
+        "name": "FunctionDef",
+        "file": "mod.rs",
+        "line": 96,
+        "col": 0
+      },
+      {
+        "name": "ClassDef",
+        "file": "mod.rs",
+        "line": 108,
+        "col": 0
+      },
+      {
+        "name": "Calls",
+        "file": "mod.rs",
+        "line": 122,
+        "col": 0
+      },
+      {
+        "name": "CallEdge",
+        "file": "mod.rs",
+        "line": 127,
+        "col": 0
+      },
+      {
+        "name": "Imports",
+        "file": "mod.rs",
+        "line": 135,
+        "col": 0
+      },
+      {
+        "name": "ImportEdge",
+        "file": "mod.rs",
+        "line": 140,
+        "col": 0
+      },
+      {
+        "name": "Cluster",
+        "file": "mod.rs",
+        "line": 147,
+        "col": 0
+      },
+      {
+        "name": "Stats",
+        "file": "mod.rs",
+        "line": 154,
+        "col": 0
+      },
+      {
+        "name": "JavaScriptExtractor",
+        "file": "extract\\javascript.rs",
+        "line": 4,
+        "col": 0
+      },
+      {
+        "name": "impl@157",
+        "file": "extract\\javascript.rs",
+        "line": 157,
+        "col": 0
+      },
+      {
+        "name": "FileType",
+        "file": "detect.rs",
+        "line": 8,
+        "col": 0
+      },
+      {
+        "name": "DiscoveredFile",
+        "file": "detect.rs",
+        "line": 154,
+        "col": 0
+      },
+      {
+        "name": "CExtractor",
+        "file": "extract\\c.rs",
+        "line": 4,
+        "col": 0
+      }
+    ]
+  },
+  "calls": {
+    "edges": [
+      {
+        "from": "extract\\mod.rs:get_extractor",
+        "to": "extract\\mod.rs:extract_all",
+        "type": "direct"
+      },
+      {
+        "from": "extract\\mod.rs:get_extractor",
+        "to": "extract\\mod.rs:get_extractor",
+        "type": "direct"
+      },
+      {
+        "from": "detect.rs:detect_file_types",
+        "to": "detect.rs:is_supported_language",
+        "type": "direct"
+      },
+      {
+        "from": "detect.rs:detect_file_types",
+        "to": "detect.rs:detect_file_types",
+        "type": "direct"
+      },
+      {
+        "from": "detect.rs:detect_file_types",
+        "to": "detect.rs:detect_files",
+        "type": "direct"
+      },
+      {
+        "from": "detect.rs:detect_file_types",
+        "to": "detect.rs:detect_files_parallel",
+        "type": "direct"
+      },
+      {
+        "from": "detect.rs:detect_file_types",
+        "to": "detect.rs:count_stats",
+        "type": "direct"
+      }
+    ]
+  },
+  "imports": {
+    "edges": [
+      {
+        "from": "output.rs",
+        "to": "super::detect::{self, DiscoveredFile}",
+        "symbol": "{self, DiscoveredFile}"
+      },
+      {
+        "from": "output.rs",
+        "to": "super::extract::{self, ExtractionResult}",
+        "symbol": "{self, ExtractionResult}"
+      },
+      {
+        "from": "output.rs",
+        "to": "super::graph::{CommunityDetector, GraphBuilder}",
+        "symbol": "{CommunityDetector, GraphBuilder}"
+      },
+      {
+        "from": "output.rs",
+        "to": "super::{AnalysisOutput, Calls, Definitions, Imports, Meta, Stats, Structure}",
+        "symbol": "{AnalysisOutput, Calls, Definitions, Imports, Meta, Stats, Structure}"
+      },
+      {
+        "from": "output.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "output.rs",
+        "to": "std::path::Path",
+        "symbol": "Path"
+      },
+      {
+        "from": "output.rs",
+        "to": "std::time::{SystemTime, UNIX_EPOCH}",
+        "symbol": "{SystemTime, UNIX_EPOCH}"
+      },
+      {
+        "from": "graph\\cluster.rs",
+        "to": "super::super::Cluster",
+        "symbol": "Cluster"
+      },
+      {
+        "from": "graph\\cluster.rs",
+        "to": "petgraph::graph::{DiGraph, NodeIndex}",
+        "symbol": "{DiGraph, NodeIndex}"
+      },
+      {
+        "from": "extract\\go.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\go.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      },
+      {
+        "from": "graph\\build.rs",
+        "to": "petgraph::graph::{DiGraph, NodeIndex}",
+        "symbol": "{DiGraph, NodeIndex}"
+      },
+      {
+        "from": "graph\\build.rs",
+        "to": "serde::{Deserialize, Serialize}",
+        "symbol": "{Deserialize, Serialize}"
+      },
+      {
+        "from": "graph\\build.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "cache.rs",
+        "to": "serde::{Deserialize, Serialize}",
+        "symbol": "{Deserialize, Serialize}"
+      },
+      {
+        "from": "cache.rs",
+        "to": "sha2::{Digest, Sha256}",
+        "symbol": "{Digest, Sha256}"
+      },
+      {
+        "from": "cache.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "cache.rs",
+        "to": "std::fs",
+        "symbol": "fs"
+      },
+      {
+        "from": "cache.rs",
+        "to": "std::path::{Path, PathBuf}",
+        "symbol": "{Path, PathBuf}"
+      },
+      {
+        "from": "extract\\java.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\java.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      },
+      {
+        "from": "extract\\mod.rs",
+        "to": "super::detect::DiscoveredFile",
+        "symbol": "DiscoveredFile"
+      },
+      {
+        "from": "extract\\mod.rs",
+        "to": "super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\mod.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "extract\\python.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\python.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      },
+      {
+        "from": "extract\\python.rs",
+        "to": "regex::Regex",
+        "symbol": "Regex"
+      },
+      {
+        "from": "extract\\rust.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\rust.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      },
+      {
+        "from": "mod.rs",
+        "to": "serde::{Deserialize, Serialize}",
+        "symbol": "{Deserialize, Serialize}"
+      },
+      {
+        "from": "mod.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "mod.rs",
+        "to": "std::path::PathBuf",
+        "symbol": "PathBuf"
+      },
+      {
+        "from": "extract\\javascript.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\javascript.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      },
+      {
+        "from": "detect.rs",
+        "to": "ignore::WalkBuilder",
+        "symbol": "WalkBuilder"
+      },
+      {
+        "from": "detect.rs",
+        "to": "rayon::prelude::*",
+        "symbol": "*"
+      },
+      {
+        "from": "detect.rs",
+        "to": "std::collections::HashMap",
+        "symbol": "HashMap"
+      },
+      {
+        "from": "detect.rs",
+        "to": "std::path::{Path, PathBuf}",
+        "symbol": "{Path, PathBuf}"
+      },
+      {
+        "from": "detect.rs",
+        "to": "walkdir::WalkDir",
+        "symbol": "WalkDir"
+      },
+      {
+        "from": "extract\\c.rs",
+        "to": "super::super::{CallEdge, ClassDef, FunctionDef, ImportEdge}",
+        "symbol": "{CallEdge, ClassDef, FunctionDef, ImportEdge}"
+      },
+      {
+        "from": "extract\\c.rs",
+        "to": "super::Extractor",
+        "symbol": "Extractor"
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "id": 0,
+      "members": [
+        "node_18",
+        "node_34",
+        "node_46",
+        "node_16",
+        "node_78",
+        "node_65"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 1,
+      "members": [
+        "node_7",
+        "node_23",
+        "node_38"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 2,
+      "members": [
+        "node_12",
+        "node_14"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 3,
+      "members": [
+        "node_61",
+        "node_62"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 4,
+      "members": [
+        "node_43",
+        "node_44"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 5,
+      "members": [
+        "node_73",
+        "node_76"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 6,
+      "members": [
+        "node_29",
+        "node_32"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 7,
+      "members": [
+        "node_9",
+        "node_2"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 8,
+      "members": [
+        "node_27"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 9,
+      "members": [
+        "node_64"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 10,
+      "members": [
+        "node_1"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 11,
+      "members": [
+        "node_47"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 12,
+      "members": [
+        "node_3"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 13,
+      "members": [
+        "node_35"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 14,
+      "members": [
+        "node_24"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 15,
+      "members": [
+        "node_68"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 16,
+      "members": [
+        "node_0"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 17,
+      "members": [
+        "node_13"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 18,
+      "members": [
+        "node_8"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 19,
+      "members": [
+        "node_6"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 20,
+      "members": [
+        "node_41"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 21,
+      "members": [
+        "node_54"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 22,
+      "members": [
+        "node_4"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 23,
+      "members": [
+        "node_39"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 24,
+      "members": [
+        "node_17"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 25,
+      "members": [
+        "node_49"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 26,
+      "members": [
+        "node_55"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 27,
+      "members": [
+        "node_63"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 28,
+      "members": [
+        "node_30"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 29,
+      "members": [
+        "node_51"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 30,
+      "members": [
+        "node_71"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 31,
+      "members": [
+        "node_77"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 32,
+      "members": [
+        "node_53"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 33,
+      "members": [
+        "node_66"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 34,
+      "members": [
+        "node_42"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 35,
+      "members": [
+        "node_70"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 36,
+      "members": [
+        "node_15"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 37,
+      "members": [
+        "node_60"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 38,
+      "members": [
+        "node_72"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 39,
+      "members": [
+        "node_26"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 40,
+      "members": [
+        "node_57"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 41,
+      "members": [
+        "node_69"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 42,
+      "members": [
+        "node_52"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 43,
+      "members": [
+        "node_37"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 44,
+      "members": [
+        "node_21"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 45,
+      "members": [
+        "node_25"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 46,
+      "members": [
+        "node_28"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 47,
+      "members": [
+        "node_48"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 48,
+      "members": [
+        "node_10"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 49,
+      "members": [
+        "node_5"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 50,
+      "members": [
+        "node_22"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 51,
+      "members": [
+        "node_50"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 52,
+      "members": [
+        "node_75"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 53,
+      "members": [
+        "node_58"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 54,
+      "members": [
+        "node_20"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 55,
+      "members": [
+        "node_19"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 56,
+      "members": [
+        "node_59"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 57,
+      "members": [
+        "node_31"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 58,
+      "members": [
+        "node_45"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 59,
+      "members": [
+        "node_74"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 60,
+      "members": [
+        "node_40"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 61,
+      "members": [
+        "node_33"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 62,
+      "members": [
+        "node_36"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 63,
+      "members": [
+        "node_11"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 64,
+      "members": [
+        "node_67"
+      ],
+      "cohesion": 0.5
+    },
+    {
+      "id": 65,
+      "members": [
+        "node_56"
+      ],
+      "cohesion": 0.5
+    }
+  ],
+  "stats": {
+    "total_files": 14,
+    "total_functions": 7,
+    "total_classes": 37,
+    "lines_of_code": 2028
+  }
+}

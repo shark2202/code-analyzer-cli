@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "code-analyzer impact output",
+  "type": "object",
+  "required": ["schema_version", "roots", "summary", "affected_files", "truncated"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "roots": { "type": "array" },
+    "summary": {
+      "type": "object",
+      "required": ["root_count", "direct_caller_count", "transitive_caller_count", "callee_count", "affected_file_count"],
+      "properties": {
+        "root_count": { "type": "integer", "minimum": 0 },
+        "direct_caller_count": { "type": "integer", "minimum": 0 },
+        "transitive_caller_count": { "type": "integer", "minimum": 0 },
+        "callee_count": { "type": "integer", "minimum": 0 },
+        "affected_file_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "direct_callers": { "type": "array" },
+    "transitive_callers": { "type": "array" },
+    "callees": { "type": "array" },
+    "affected_files": { "type": "array", "items": { "type": "string" } },
+    "suggested_tests": { "type": "array" },
+    "truncated": { "type": "object" }
+  }
+}
